@@ -14,10 +14,30 @@ Welcome to my GitHub! I am a software engineer specializing in cross-platform mo
 
 ### 🛠️ Tech Stack & Tools
 
-* **Mobile Development:** Flutter, Dart, Android Health Connect APIs
-* **Backend & Web:** PHP, Laravel (Eloquent Models, Controllers, RESTful APIs)
-* **Systems & Algorithmic Programming:** Go
-* **DevOps & Infrastructure:** Docker, Docker Compose
+**Mobile Development:**
+<p>
+  <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Android%20Health%20Connect-%233DDC84.svg?style=for-the-badge&logo=android&logoColor=white" alt="Android Health Connect APIs" />
+</p>
+
+**Backend & Web:**
+<p>
+  <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+</p>
+<p><em>(Including Eloquent Models, Controllers, RESTful APIs)</em></p>
+
+**Systems & Algorithmic Programming:**
+<p>
+  <img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+</p>
+
+**DevOps & Infrastructure:**
+<p>
+  <img src="https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Docker%20Compose-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
+</p>
 
 ---
 
